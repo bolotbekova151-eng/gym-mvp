@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gym MVP</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+  <section id="home" class="screen">
+    <p class="muted">Sunday, Dec 13</p>
+    <h1>Good morning, Begimai</h1>
+    <div class="hero">
+      <span class="tag">Today's workout</span>
+      <h2>Leg day</h2>
+      <p>45 min · <span id="count">0</span> exercises</p>
+      <a class="btn" href="#plan">View workout →</a>
+    </div>
+    <h3>Your week</h3>
+    <div class="stats">
+      <div><b>3</b><small>Workouts</small></div>
+      <div><b>135</b><small>Minutes</small></div>
+      <div><b>6</b><small>Day streak</small></div>
+    </div>
+  </section>
+
+  <section id="plan" class="screen" hidden>
+    <h1>Workout plan</h1>
+    <input id="search" type="search" placeholder="Search exercise..." aria-label="Search exercise">
+    <ul id="list" class="list"></ul>
+    <p id="empty" class="muted" hidden>No exercises found.</p>
+  </section>
+
+  <section id="profile" class="screen" hidden>
+    <h1>Profile</h1>
+    <div class="card">
+      <h2>Begimai Bolotbekova</h2>
+      <p class="muted">Member since 2026</p>
+      <p><span class="badge">Active</span></p>
+    </div>
+    <h3>Your activity</h3>
+    <div class="stats">
+      <div><b>48</b><small>Workouts</small></div>
+      <div><b>12</b><small>Week streak</small></div>
+      <div><b>36h</b><small>Training</small></div>
+    </div>
+  </section>
+
+  <nav class="tabs">
+    <a href="#home">Home</a>
+    <a href="#plan">Plan</a>
+    <a href="#profile">Profile</a>
+  </nav>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
